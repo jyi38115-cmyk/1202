@@ -8,7 +8,7 @@
 <style>
 :root{--ink:#142c3a;--muted:#5e7480;--bg:#f3f6f7;--card:#fff;--line:#dce5e9;--accent:#147d83;--gold:#d6a64b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Noto Sans TC",sans-serif}
-header{background:linear-gradient(120deg,#102b3f,#17636b);color:white;padding:56px 22px 48px} .wrap{max-width:1020px;margin:auto}
+header{background:linear-gradient(120deg,#102b3f,#17636b);color:white;padding:56px 22px 48px}.wrap{max-width:1020px;margin:auto}
 .eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;color:#b8dadd}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.15;margin:.5rem 0}header p{max-width:650px;color:#e0eff0}
 main{padding:28px 22px 64px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:18px;box-shadow:0 5px 18px #102b3f08}
@@ -23,19 +23,34 @@ footer{text-align:center;color:var(--muted);padding:24px;font-size:.85rem}
 <div class="eyebrow">Geophysics · Field Notes</div>
 <h1>1202｜重力實驗紀錄</h1>
 <p>重力測量實驗的觀測紀錄、原始資料、處理流程與分析成果。以可追溯、可驗證的方式保存每一次實驗。</p>
-<span class="tag">資料持續建置中</span>
+<span class="tag">觀測紀錄已新增・資料分析待進行</span>
 </div></header>
 <main class="wrap">
 <section class="grid">
 <div class="card"><div class="label">實驗日期</div><div class="value">2026 年 12 月 2 日</div></div>
 <div class="card"><div class="label">測量儀器</div><div class="value">Scintrex CG-6 AUTOGRAV</div></div>
-<div class="card"><div class="label">紀錄狀態</div><div class="value">初始紀錄・待補完整資料</div></div>
+<div class="card"><div class="label">本次設定</div><div class="value">每站 30 秒 × 5 次</div></div>
 </section>
 <section class="card">
 <h2>實驗紀錄</h2>
 <div class="tablewrap"><table><thead><tr><th>日期</th><th>實驗</th><th>儀器</th><th>狀態</th></tr></thead>
-<tbody><tr><td>2026-12-02</td><td><a href="experiments/2026-12-02/">重力測量紀錄</a></td><td>CG-6 AUTOGRAV</td><td>初始紀錄</td></tr></tbody></table></div>
-<p><a href="experiments/2026-12-02/">查看 2026-12-02 實驗紀錄 →</a></p>
+<tbody><tr><td>2026-12-02</td><td><a href="experiments/2026-12-02/">重力測量紀錄</a></td><td>CG-6 AUTOGRAV</td><td>已加入課堂筆記、觀測表摘要與心得</td></tr></tbody></table></div>
+<p><a href="experiments/2026-12-02/">查看完整 2026-12-02 實驗紀錄 →</a></p>
+</section>
+<section class="card">
+<h2>本次實驗摘要</h2>
+<ul>
+<li>課堂介紹絕對重力測量建立基準，以及相對重力測量逐站擴展測量網的概念。</li>
+<li>CG-6 操作包含調整三腳架整平至綠燈範圍、設定 Record，並以每次 30 秒、5 次進行觀測。</li>
+<li>課堂說明小範圍測量約每隔 2 小時回到原測站循環測量，以考量地球潮汐及觀測誤差等影響。</li>
+<li>已收到手寫觀測表照片，測點編號與讀值仍待逐筆核對轉錄；目前不將未核對的手寫數字作為正式結果。</li>
+</ul>
+</section>
+<section class="card">
+<h2>實驗心得</h2>
+<p>小小一台 CG-6 相對重力儀竟然要價約 400 萬元，讓我深刻感受到，想成為一名科學家，除了需要好奇心與專業知識，也需要投入相當多的設備與資源。</p>
+<p>這次聽完老師們的講解，雖然我們還沒開始分析觀測資料，但我已經對重力測量有了更深入的認識。從絕對重力儀建立測量基準，到利用相對重力儀逐站測量、擴展測量網，再到每隔一段時間回到原測站進行循環測量，我開始理解，重力測量並不是單純把儀器架好、讀取數值而已。測量時還需要考慮地球潮汐與觀測誤差等因素，透過重複觀測與資料比較，才能讓結果更可靠。</p>
+<p>我也覺得 CG-6 的操作很有趣。原本以為重力儀只是測量重力的儀器，經過老師的說明後，才知道它是透過感測系統與回饋機制來推估重力變化；而整平、設定觀測時間與重複測量等步驟，也都和最後取得的資料品質有關。這讓我更能體會，科學儀器背後往往結合了許多精密的設計與原理。</p>
 </section>
 <section class="card">
 <h2>專案資料</h2>
@@ -50,7 +65,7 @@ footer{text-align:center;color:var(--muted);padding:24px;font-size:.85rem}
 </section>
 <section class="card">
 <h2>資料完整性說明</h2>
-<p>目前已確認使用 Scintrex CG-6 AUTOGRAV，並有儀器與操作畫面照片。測站名稱、座標、高程、完整原始輸出檔及修正參數仍待補充；照片中辨識到的讀值不作為正式觀測結果。</p>
+<p>目前已確認使用 Scintrex CG-6 AUTOGRAV，並收到手寫觀測表影像。測站位置、座標、高程、重力值單位、逐筆數位轉錄及原始儀器輸出檔仍待補充；未經核對的手寫讀值不作為正式觀測結果。</p>
 <p class="muted">原則：不以推測補造數據；原始資料保留不覆寫，處理結果需記錄來源、單位、時間基準、公式與參數。</p>
 </section>
 </main>

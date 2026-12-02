@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b3f">
+<title>1202｜重力實驗紀錄</title>
+<style>
+:root{--ink:#142c3a;--muted:#5e7480;--bg:#f3f6f7;--card:#fff;--line:#dce5e9;--accent:#147d83;--gold:#d6a64b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Noto Sans TC",sans-serif}
+header{background:linear-gradient(120deg,#102b3f,#17636b);color:white;padding:56px 22px 48px} .wrap{max-width:1020px;margin:auto}
+.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;color:#b8dadd}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.15;margin:.5rem 0}header p{max-width:650px;color:#e0eff0}
+main{padding:28px 22px 64px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:18px;box-shadow:0 5px 18px #102b3f08}
+.label{font-size:.8rem;color:var(--muted)}.value{font-size:1.25rem;font-weight:700}.tag{display:inline-block;border-radius:99px;background:#e7f3f2;color:#17636b;padding:3px 11px;font-size:.82rem}
+h2{font-size:1.35rem;margin:0 0 12px}h3{font-size:1rem;margin:0 0 8px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+ul{padding-left:1.25rem}.muted{color:var(--muted)}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:500px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}
+footer{text-align:center;color:var(--muted);padding:24px;font-size:.85rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Geophysics · Field Notes</div>
+<h1>1202｜重力實驗紀錄</h1>
+<p>重力測量實驗的觀測紀錄、原始資料、處理流程與分析成果。以可追溯、可驗證的方式保存每一次實驗。</p>
+<span class="tag">資料持續建置中</span>
+</div></header>
+<main class="wrap">
+<section class="grid">
+<div class="card"><div class="label">實驗日期</div><div class="value">2026 年 12 月 2 日</div></div>
+<div class="card"><div class="label">測量儀器</div><div class="value">Scintrex CG-6 AUTOGRAV</div></div>
+<div class="card"><div class="label">紀錄狀態</div><div class="value">初始紀錄・待補完整資料</div></div>
+</section>
+<section class="card">
+<h2>實驗紀錄</h2>
+<div class="tablewrap"><table><thead><tr><th>日期</th><th>實驗</th><th>儀器</th><th>狀態</th></tr></thead>
+<tbody><tr><td>2026-12-02</td><td><a href="experiments/2026-12-02/">重力測量紀錄</a></td><td>CG-6 AUTOGRAV</td><td>初始紀錄</td></tr></tbody></table></div>
+<p><a href="experiments/2026-12-02/">查看 2026-12-02 實驗紀錄 →</a></p>
+</section>
+<section class="card">
+<h2>專案資料</h2>
+<div class="grid">
+<div><h3>觀測資料</h3><p class="muted">原始讀數與未修改檔案</p><a href="data/raw/">data/raw/ →</a></div>
+<div><h3>處理資料</h3><p class="muted">整理後資料、修正結果</p><a href="data/processed/">data/processed/ →</a></div>
+<div><h3>實驗照片</h3><p class="muted">現場、儀器與測站影像</p><a href="images/">images/ →</a></div>
+<div><h3>分析程式</h3><p class="muted">計算、品質檢查與繪圖</p><a href="analysis/">analysis/ →</a></div>
+<div><h3>實驗報告</h3><p class="muted">報告、圖表與附錄</p><a href="reports/">reports/ →</a></div>
+<div><h3>參考文件</h3><p class="muted">儀器文件、方法與公式依據</p><a href="docs/">docs/ →</a></div>
+</div>
+</section>
+<section class="card">
+<h2>資料完整性說明</h2>
+<p>目前已確認使用 Scintrex CG-6 AUTOGRAV，並有儀器與操作畫面照片。測站名稱、座標、高程、完整原始輸出檔及修正參數仍待補充；照片中辨識到的讀值不作為正式觀測結果。</p>
+<p class="muted">原則：不以推測補造數據；原始資料保留不覆寫，處理結果需記錄來源、單位、時間基準、公式與參數。</p>
+</section>
+</main>
+<footer>1202 重力實驗紀錄 · GitHub Pages</footer>
+</body></html>
